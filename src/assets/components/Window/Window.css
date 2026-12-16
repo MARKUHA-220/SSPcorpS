@@ -1,0 +1,48 @@
+.Window {
+    background: #c0c0c0;
+    border: 2px solid white;
+    border-right-color: #666;
+    border-bottom-color: #666;
+}
+
+.WindowTitle {
+    background: linear-gradient(
+        90deg,
+        #000080,
+        #1084d0
+    );
+
+    color: white;
+    padding: 4px 6px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.WindowButtons {
+    display: flex;
+    gap: 3px;
+}
+
+.WindowButtons button {
+    width: 20px;
+    height: 19px;
+    padding: 0;
+    font-weight: bold;
+    background: #c0c0c0;
+
+    border: 1px solid white;
+    border-right-color: #555;
+    border-bottom-color: #555;
+}
+
+.WindowContent {
+    padding: 12px;
+    line-height: 1.6;
+}
+
+.WindowContent h2 {
+    margin-top: 0;
+}

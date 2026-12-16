@@ -1,0 +1,45 @@
+.Navigation {
+    width: 190px;
+    flex-shrink: 0;
+    padding: 8px;
+    background: #c0c0c0;
+
+    border: 2px solid white;
+    border-right-color: #555;
+    border-bottom-color: #555;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.Navigation a {
+    display: block;
+    padding: 8px;
+    background: #dfdfdf;
+
+    border: 2px solid white;
+    border-right-color: #777;
+    border-bottom-color: #777;
+
+    text-decoration: none;
+    color: #000080;
+    font-weight: bold;
+}
+
+.Navigation a:hover {
+    background: #000080;
+    color: white;
+}
+
+.NavTitle {
+    background: #000080;
+    color: white;
+    padding: 6px;
+    font-weight: bold;
+}
+
+.Navigation p {
+    margin: 2px;
+    font-size: 11px;
+}

@@ -1,0 +1,38 @@
+.Header {
+    min-height: 110px;
+    background: linear-gradient(
+        90deg,
+        #000080,
+        #1084d0,
+        #000080
+    );
+
+    color: white;
+    padding: 15px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 2px solid white;
+    border-right-color: #444;
+    border-bottom-color: #444;
+}
+
+.HeaderLogo h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.HeaderLogo span {
+    display: block;
+    margin-top: 5px;
+    color: #c0e0ff;
+}
+
+.HeaderStatus {
+    font-weight: bold;
+    font-size: 11px;
+    color: #00ff00;
+}
