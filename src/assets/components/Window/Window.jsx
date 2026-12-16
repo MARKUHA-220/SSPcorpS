@@ -17,7 +17,7 @@ function Window(props) {
                 </div>
             </div>
 
-            {!minimized && (
+            {minimized && (
                 <div className="WindowContent">
                     {props.children}
                 </div>
