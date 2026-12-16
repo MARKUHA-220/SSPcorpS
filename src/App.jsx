@@ -8,6 +8,8 @@ import Home from "./assets/pages/Home";
 import Archive from "./assets/pages/Archive";
 import About from "./assets/pages/About";
 
+import Games from "./assets/pages/Games/Games"
+
 import "./App.css";
 
 function App() {
@@ -27,6 +29,9 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/archive" element={<Archive />} />
               <Route path="/about" element={<About />} />
+              {/* <Route path="/archive/wiki" element={<Wiki />} /> */}
+              <Route path="/archive/games" element={<Games />} />
+              {/* <Route path="/archive/art" element={<Art />} /> */}
             </Routes>
           </main>
         </div>

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Window from '../components/Window/Window'
 
 function Archive() {
@@ -7,11 +8,18 @@ function Archive() {
             <Window title="FILE ARCHIVE">
                 <h2>Available games</h2>
 
-                <ul>
+                {/* <ul>
                     <li><a href="">📁 Wiki</a></li>
                     <li><a href="">📁 Games</a></li>
                     <li><a href="">📁 Art</a></li>
+                </ul> */}
+
+                <ul>
+                    <li><Link to="/archive/wiki">Wiki</Link></li>
+                    <li><Link to="/archive/games">Games</Link></li>
+                    <li><Link to="/archive/art">Art</Link></li>
                 </ul>
+
             </Window>
 
             {/* <Window title="ARCHIVE INFORMATION">
