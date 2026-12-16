@@ -5,8 +5,8 @@ function Archive() {
     return (
         <div className="Page">
 
-            <Window title="FILE ARCHIVE">
-                <h2>Available games</h2>
+            <Window title="АРХИВ ФАЙЛОВ">
+                <h2>Доступные игры</h2>
 
                 {/* <ul>
                     <li><a href="">📁 Wiki</a></li>
@@ -15,9 +15,9 @@ function Archive() {
                 </ul> */}
 
                 <ul>
-                    <li><Link to="/archive/wiki">Wiki</Link></li>
-                    <li><Link to="/archive/games">Games</Link></li>
-                    <li><Link to="/archive/art">Art</Link></li>
+                    <li><Link to="/archive/wiki">Вики</Link></li>
+                    <li><Link to="/archive/games">Игры</Link></li>
+                    <li><Link to="/archive/art">Арт</Link></li>
                 </ul>
 
             </Window>

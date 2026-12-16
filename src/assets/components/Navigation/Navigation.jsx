@@ -6,19 +6,19 @@ function Navigation() {
         <aside className="Navigation">
 
             <div className="NavTitle">
-                NAVIGATION
+                НАВИГАЦИЯ
             </div>
 
-            <Link to="/">01. Home</Link>
-            <Link to="/archive">02. Archive</Link>
-            <Link to="/about">03. About</Link>
+            <Link to="/">01. Главная</Link>
+            <Link to="/archive">02. Архив</Link>
+            <Link to="/about">03. О сайте</Link>
 
             <div className="NavTitle">
-                SYSTEM
+                СИСТЕМА
             </div>
 
-            <p>Connection: ONLINE</p>
-            <p>Version: 1.0.0</p>
+            <p>Соединение: OK</p>
+            <p>Версия: 1.0.0</p>
 
         </aside>
     )

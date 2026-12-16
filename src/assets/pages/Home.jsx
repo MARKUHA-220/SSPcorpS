@@ -4,29 +4,29 @@ function Home() {
     return (
         <div className="Page">
 
-            <Window title="WELCOME TO RETRO.NET">
-                <h2>Welcome, visitor (or not)!</h2>
+            <Window title="ДОБРО ПОЖАЛОВАТЬ НА RETRO.NET">
+                <h2>Добро пожаловать, посетитель (или нет)!</h2>
                 <p>
-                    &gt; Mama is dat roblox?
+                    &gt; Мам, это Roblox?
                 </p>
                 <p>
-                    &lt; No
+                    &lt; Нет
                 </p>
             </Window>
 
-            <Window title="LATEST NEWS">
-                <h3>Idk</h3>
-                <p>Go to my github</p>
+            <Window title="ПОСЛЕДНИЕ НОВОСТИ">
+                <h3>Не знаю</h3>
+                <p>Посетите мой GitHub</p>
                 <hr />
-                <h3>Or or or</h3>
-                <p>Nothing</p>
+                <h3>Аффывипаываываываыв</h3>
+                <p>Кал</p>
             </Window>
 
-            <Window title="INFORMATION">
-                <p>Visitors today: idk</p>
-                <p>Recommended resolution: 1024x768</p>
-                <p>Best viewed in Internet Explorer 5.0+</p>
-                <p>Trans live are A-a-ACK!</p>
+            <Window title="ИНФОРМАЦИЯ">
+                <p>Посетителей сегодня: не знаю</p>
+                <p>Рекомендуемое разрешение: 1024x768</p>
+                <p>Лучше всего смотреть в Internet Explorer 5.0+</p>
+                <p>Truns right is hu a-A-ACK!</p>
             </Window>
 
         </div>

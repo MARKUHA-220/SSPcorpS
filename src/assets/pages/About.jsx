@@ -4,25 +4,25 @@ function About() {
     return (
         <div className="Page">
 
-            <Window title="ABOUT MEEEeEeeeEee">
-                <h2>HI</h2>
+            <Window title="ОБО МНЕЕЕеЕееЕее">
+                <h2>ПРИВЕТ</h2>
                 <p>
-                    I am a human!!!
+                    Я человек!!!
                 </p>
                 <p>
-                    And i 18 years old
+                    Мне 18 лет.
                 </p>
                 <p>
-                    And i love play games o algo.
+                    И я люблю играть в игры и всякое другое.
                 </p>
             </Window>
 
-            <Window title="ABOUT THIS WEBSITE">
+            <Window title="ОБ ЭТОМ САЙТЕ">
                 <p>
-                    PROGRESS.NET is a personal website inspiredby the early days of the Web.
+                    PROGRESS.NET — персональный сайт, вдохновлённый ранними годами Всемирной паутины.
                 </p>
                 <p>
-                    Also its my personal software distribution site.
+                    Кроме того, это мой персональный центр распространения программного обеспечения.
                 </p>
             </Window>
 
