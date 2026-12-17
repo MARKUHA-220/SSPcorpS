@@ -12,8 +12,7 @@ body {
 
 .App {
     max-width: 1500px;
-    min-width: 600px;
-    min-height: 50vh;
+    min-width: 800px;
     margin: 20px auto;
     background: #c0c0c0;
     border: 2px solid #fff;
