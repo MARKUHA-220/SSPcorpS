@@ -12,8 +12,8 @@ function Window(props) {
                     <button onClick={() => setMinimized(!minimized)}>
                         _
                     </button>
-                    <button>□</button>
-                    <button>×</button>
+                    {/* <button>□</button>
+                    <button>×</button> */}
                 </div>
             </div>
 
