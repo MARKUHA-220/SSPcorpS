@@ -9,8 +9,8 @@ function Window(props) {
         <span>{props.title}</span>
         <div className="WindowButtons">
           <button onClick={() => setMinimized(!minimized)}>_</button>
-          <button>□</button>
-          <button>×</button>
+          {/* <button>□</button>
+          <button>×</button> */}
         </div>
       </div>
 
