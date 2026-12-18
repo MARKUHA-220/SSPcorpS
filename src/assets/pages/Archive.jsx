@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom'
 import Window from '../components/Window/Window'
+import TWindow from '../components/TWindow/TWindow'
 
 function Archive() {
     return (
         <div className="Page">
 
-            <Window title="АРХИВ ФАЙЛОВ">
+            <TWindow title="АРХИВ ФАЙЛОВ">
                 <h2>Доступные игры</h2>
 
                 {/* <ul>
@@ -20,7 +21,7 @@ function Archive() {
                     <li><Link to="/archive/art">Арт</Link></li>
                 </ul>
 
-            </Window>
+            </TWindow>
 
             {/* <Window title="ARCHIVE INFORMATION">
                 <p>Archive status: ONLINE</p>

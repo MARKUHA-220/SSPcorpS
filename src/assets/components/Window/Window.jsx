@@ -1,30 +1,22 @@
-import { useState } from 'react'
-import './Window.css'
+import { useState } from "react";
+import "./Window.css";
 
 function Window(props) {
-    const [minimized, setMinimized] = useState(false)
-    return (
-        <section className="Window">
+  const [minimized, setMinimized] = useState(false);
+  return (
+    <section className="Window">
+      <div className="WindowTitle">
+        <span>{props.title}</span>
+        <div className="WindowButtons">
+          <button onClick={() => setMinimized(!minimized)}>_</button>
+          <button>□</button>
+          <button>×</button>
+        </div>
+      </div>
 
-            <div className="WindowTitle">
-                <span>{props.title}</span>
-                <div className="WindowButtons">
-                    <button onClick={() => setMinimized(!minimized)}>
-                        _
-                    </button>
-                    <button>□</button>
-                    <button>×</button>
-                </div>
-            </div>
-
-            {minimized && (
-                <div className="WindowContent">
-                    {props.children}
-                </div>
-            )}
-
-        </section>
-    )
+      {minimized && <div className="WindowContent">{props.children}</div>}
+    </section>
+  );
 }
 
-export default Window
+export default Window;

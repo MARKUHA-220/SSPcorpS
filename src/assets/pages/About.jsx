@@ -1,10 +1,11 @@
 import Window from '../components/Window/Window'
+import TWindow from '../components/TWindow/TWindow'
 
 function About() {
     return (
         <div className="Page">
 
-            <Window title="ОБО МНЕЕЕеЕееЕее">
+            <TWindow title="ОБО МНЕЕЕеЕееЕее">
                 <h2>ПРИВЕТ</h2>
                 <p>
                     Я человек!!!
@@ -15,7 +16,7 @@ function About() {
                 <p>
                     И я люблю играть в игры и всякое другое.
                 </p>
-            </Window>
+            </TWindow>
 
             <Window title="ОБ ЭТОМ САЙТЕ">
                 <p>

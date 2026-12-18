@@ -1,0 +1,36 @@
+.TWindow {
+    background: #c0c0c0;
+    border: 2px solid white;
+    border-right-color: #666;
+    border-bottom-color: #666;
+}
+
+.TWindowTitle {
+    background: linear-gradient(
+        90deg,
+        #000080,
+        #1084d0
+    );
+
+    color: white;
+    padding: 4px 6px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.TWindowButtons {
+    display: flex;
+    gap: 3px;
+}
+
+.TWindowContent {
+    padding: 12px;
+    line-height: 1.6;
+}
+
+.TWindowContent h2 {
+    margin-top: 0;
+}
