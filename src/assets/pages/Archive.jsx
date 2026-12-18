@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import Window from '../components/Window/Window'
+// import Window from '../components/Window/Window'
 import TWindow from '../components/TWindow/TWindow'
 
 function Archive() {

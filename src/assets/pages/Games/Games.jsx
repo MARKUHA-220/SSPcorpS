@@ -1,10 +1,11 @@
 import Window from "./../../components/Window/Window";
+import TWindow from './../../components/TWindow/TWindow'
 
 function Games() {
     return (
         <div className="Page">
 
-            <Window title="Добро пожаловать в мультивселенную прогресса">
+            <TWindow title="Добро пожаловать в мультивселенную прогресса">
                 <h2>А?</h2>
                 <p>
                     &gt; Что это и как это есть?
@@ -12,7 +13,7 @@ function Games() {
                 <p>
                     &lt; Я сам не знаю, просто люблю мечтать о всякой херне и потом это показывать всем.
                 </p>
-            </Window>
+            </TWindow>
 
             <Window title="500">
                 <h3>Вселенная 500</h3>

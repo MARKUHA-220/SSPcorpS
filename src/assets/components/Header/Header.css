@@ -36,3 +36,9 @@
     font-size: 11px;
     color: #00ff00;
 }
+
+@media (max-width: 768px) {
+    .HeaderStatus {
+        display: none;
+    }
+}

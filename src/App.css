@@ -12,7 +12,6 @@ body {
 
 .App {
     max-width: 1500px;
-    min-width: 800px;
     margin: 20px auto;
     background: #c0c0c0;
     border: 2px solid #fff;
@@ -55,6 +54,10 @@ a:hover {
 }
 
 @media (max-width: 768px) {
+    .App{
+        max-width: 500px;
+    }
+
     .MainLayout {
         display: grid;
         margin-bottom: 8px;
