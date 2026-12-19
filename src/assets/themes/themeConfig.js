@@ -19,14 +19,14 @@ export const HOLIDAY_EFFECTS = {
     minSnowDuration: 7,
     maxSnowDuration: 50,
     maxSnowDrift: 70,
-    imagePath: "../holiday-images/new-year.png",
+    imagePath: `${import.meta.env.BASE_URL}holiday-images/new-year.png`
   },
   halloween: {
     batCount: 25,
     minBatInterval: 1800,
     maxBatInterval: 36000,
     batFlightDuration: 1200,
-    imagePath: "../holiday-images/halloween.png",
+    imagePath: `${import.meta.env.BASE_URL}holiday-images/halloween.png`,
   },
 };
 
