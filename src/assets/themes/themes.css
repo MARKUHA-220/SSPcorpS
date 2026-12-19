@@ -1,0 +1,303 @@
+.Theme {
+  min-height: 100vh;
+}
+
+.Theme--new-year .Header {
+  background-color: #075b35;
+  background-image:
+    radial-gradient(circle, rgba(255, 0, 0, 0.75) 3px, transparent 2px),
+    radial-gradient(circle, rgba(238, 255, 0, 0.55) 3px, transparent 2px),
+    linear-gradient(110deg, #075b35, #0b854b, #075b35);
+  background-position: 0 0, 24px 18px, 0 0;
+  background-size: 46px 46px, 58px 58px, auto;
+}
+
+.Theme--new-year .HeaderStatus {
+  color: #ffe66d;
+}
+
+.Theme--halloween .Header {
+  background: linear-gradient(110deg, #33124f, #a3420b, #33124f);
+}
+
+.Theme--halloween::before {
+  position: fixed;
+  z-index: 10;
+  pointer-events: none;
+  content: "";
+  inset: 0;
+  background: rgb(18 8 25 / 65%);
+  mix-blend-mode: multiply;
+}
+
+.Theme--halloween h2 {
+  color: #8c3d12;
+}
+
+.HolidayEffects {
+  position: fixed;
+  z-index: 11;
+  overflow: hidden;
+  pointer-events: none;
+  inset: 0;
+}
+
+.Snowflake {
+  position: absolute;
+  top: -8px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 4px rgb(255 255 255 / 75%);
+  animation: snowfall linear infinite;
+}
+
+.BatFlock {
+  position: fixed;
+  z-index: 11;
+  left: -20%;
+  width: 300px;
+  height: 160px;
+  pointer-events: none;
+  animation: bat-fly linear both;
+}
+
+.BatFlock--right {
+  right: -20%;
+  left: auto;
+  animation-name: bat-fly-reverse;
+}
+
+.BatPosition {
+  position: absolute;
+  display: block;
+  animation: bat-drift ease-in-out infinite alternate;
+}
+
+.FlyingBat {
+  display: block;
+  height: auto;
+  overflow: visible;
+  fill: #17111e;
+  filter: drop-shadow(0 1px 3px rgb(0 0 0 / 55%));
+  animation: bat-flap 0.45s ease-in-out infinite alternate;
+}
+
+.HolidayCornerImage {
+  position: fixed;
+  z-index: 12;
+  right: 20px;
+  bottom: 20px;
+  height: 225px;
+  width: 225px;
+  pointer-events: none;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgb(0 0 0 / 35%));
+}
+
+@keyframes snowfall {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(var(--snow-drift), 110vh, 0);
+  }
+}
+
+@keyframes bat-fly {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(140vw);
+  }
+}
+
+@keyframes bat-fly-reverse {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-140vw);
+  }
+}
+
+@keyframes bat-flap {
+  from {
+    transform: scaleX(0.78) scaleY(0.88);
+  }
+
+  to {
+    transform: scaleX(1.08) scaleY(1.12);
+  }
+}
+
+@keyframes bat-drift {
+  from {
+    transform: translateY(-10px);
+  }
+
+  to {
+    transform: translateY(10px);
+  }
+}
+
+.Theme--terminal {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  background: #100a05;
+  color: #ffad5c;
+  font-family: "Perfect DOS VGA 437", "Lucida Console", "Courier New", monospace;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 5px rgb(255 132 32 / 65%);
+}
+
+body:has(.Theme--terminal),
+#root:has(.Theme--terminal) {
+  background: #100a05;
+}
+
+body:has(.Theme--terminal) {
+  color: #ffad5c;
+}
+
+.Theme--terminal::before,
+.Theme--terminal::after {
+  position: fixed;
+  z-index: 14;
+  pointer-events: none;
+  content: "";
+  inset: 0;
+}
+
+.Theme--terminal::before {
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgb(255 151 73 / 16%) 0 3px,
+      transparent 1px 3px,
+      rgb(0 0 0 / 28%) 3px 6px,
+      transparent 4px 3px
+    ),
+    rgb(255 105 0 / 5%);
+  animation: terminal-scanlines 2.4s ease-in-out infinite alternate;
+  mix-blend-mode: screen;
+}
+ 
+.Theme--terminal::after {
+  z-index: 15;
+  inset: -4px 0 auto;
+  height: 3px;
+  background: rgba(255, 113, 18, 0.8);
+  box-shadow:
+    0 0 15px 3px #ff8c32,
+    0 0 50px 8px rgba(228, 100, 15, 0.85);
+  animation: terminal-scan 7s linear infinite;
+}
+
+.Theme--terminal .App,
+.Theme--terminal .Content,
+.Theme--terminal .Navigation,
+.Theme--terminal .Footer,
+.Theme--terminal .Window,
+.Theme--terminal .TWindow,
+.Theme--terminal .ThemePickerButton,
+.Theme--terminal .ThemePickerMenu,
+.Theme--terminal .ThemePickerOption,
+.Theme--terminal .Navigation a,
+.Theme--terminal .NavTitle,
+.Theme--terminal .WindowButtons button {
+  border: 1px solid #ff8c32;
+  background-color: #170d06;
+  color: #ffad5c;
+  box-shadow:
+    0 0 5px rgb(255 132 32 / 55%),
+    inset 0 0 5px rgb(255 132 32 / 15%);
+}
+
+.Theme--terminal .App {
+  background: #100a05;
+}
+
+.Theme--terminal .Header,
+.Theme--terminal .WindowTitle,
+.Theme--terminal .TWindowTitle {
+  border: 1px solid #ff9b45;
+  background: #201006;
+  color: #ffc078;
+  box-shadow: 0 0 8px rgb(255 132 32 / 70%);
+}
+
+.Theme--terminal .HeaderLogo span,
+.Theme--terminal .HeaderStatus,
+.Theme--terminal h1,
+.Theme--terminal h2,
+.Theme--terminal h3,
+.Theme--terminal a {
+  color: #ffad5c;
+  text-shadow:
+    0 0 4px rgb(255 132 32 / 85%),
+    0 0 12px rgb(255 111 18 / 55%);
+}
+
+.Theme--terminal .Navigation a:hover,
+.Theme--terminal .ThemePickerOption:hover,
+.Theme--terminal .ThemePickerOption[aria-pressed="true"] {
+  background: #512300;
+  color: #ffe0b5;
+}
+
+.Theme--terminal .ThemePickerOption {
+  color: #ffad5c;
+}
+
+.Theme--terminal .ThemePickerOption:hover,
+.Theme--terminal .ThemePickerOption[aria-pressed="true"] {
+  border-color: #ffb45e;
+}
+
+.Theme--terminal hr {
+  border: 0;
+  border-top: 1px solid #ff8c32;
+  box-shadow: 0 0 6px rgb(255 132 32 / 70%);
+}
+
+.Theme--terminal :focus-visible {
+  outline: 1px solid #ffd39b;
+  outline-offset: 3px;
+}
+
+@keyframes terminal-scan {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(100vh + 8px));
+  }
+}
+
+@keyframes terminal-scanlines {
+  from {
+    opacity: 0.45;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Snowflake,
+  .BatFlock,
+  .BatPosition,
+  .FlyingBat,
+  .Theme--terminal::before,
+  .Theme--terminal::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

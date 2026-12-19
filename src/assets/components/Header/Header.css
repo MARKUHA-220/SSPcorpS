@@ -19,6 +19,82 @@
     border-bottom-color: #444;
 }
 
+.HeaderControls {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ThemePicker {
+    position: relative;
+    color: #222;
+}
+
+.ThemePickerButton {
+    min-width: 150px;
+    padding: 8px 10px;
+    background: #c0c0c0;
+    border: 2px solid white;
+    border-right-color: #444;
+    border-bottom-color: #444;
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+}
+
+.ThemePickerButton::-webkit-details-marker {
+    display: none;
+}
+
+.ThemePickerButton::after {
+    content: " ▼";
+    font-size: 10px;
+}
+
+.ThemePicker[open] .ThemePickerButton {
+    border-color: #444;
+    border-right-color: white;
+    border-bottom-color: white;
+}
+
+.ThemePickerMenu {
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + 4px);
+    right: 0;
+    display: grid;
+    min-width: 190px;
+    padding: 4px;
+    background: #c0c0c0;
+    border: 2px solid white;
+    border-right-color: #444;
+    border-bottom-color: #444;
+}
+
+.ThemePickerOption {
+    padding: 7px 8px;
+    border: 0;
+    background: transparent;
+    color: #222;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+}
+
+.ThemePickerOption:hover,
+.ThemePickerOption[aria-pressed="true"] {
+    background: #000080;
+    color: white;
+}
+
+.ThemePickerHint {
+    display: block;
+    margin-top: 2px;
+    font-size: 10px;
+    opacity: 0.8;
+}
+
 .HeaderLogo h1 {
     margin: 0;
     font-size: 32px;
@@ -38,6 +114,11 @@
 }
 
 @media (max-width: 768px) {
+    .Header {
+        align-items: flex-start;
+        gap: 16px;
+    }
+
     .HeaderStatus {
         display: none;
     }
