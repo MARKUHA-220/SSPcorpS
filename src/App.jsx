@@ -1,4 +1,4 @@
-import { HashRouter, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 
 import Header from "./assets/components/Header/Header";
 import Navigation from "./assets/components/Navigation/Navigation";
@@ -19,8 +19,7 @@ function App() {
   const { theme, themeMode, automaticTheme, setThemeMode } = useTheme();
 
   return (
-    <HashRouter>
-      <div className={`Theme Theme--${theme}`}>
+    <div className={`Theme Theme--${theme}`}>
         <ThemeEffects theme={theme} />
         <div className="App">
           <Header
@@ -49,8 +48,7 @@ function App() {
 
           <Footer text="Connected to PROGRESSAI.NET mainframe" />
         </div>
-      </div>
-    </HashRouter>
+    </div>
   );
 }
 
